@@ -1,0 +1,1 @@
+Implement backpropagation from scratch following Andrej Karpathy's lecture.
